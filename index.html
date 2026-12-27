@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#home" class="logo">portfolio</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contacts">Contact</a></li>
+            </ul>
+            <button id="theme-btn" type="button" aria-pressed="false">Dark Mode</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <p class="eyebrow" >Hello I'M</p>
+            <h1>Sahil Singh</h1>
+            <h2>CS student &amp; Web Developer</h2>
+            <p>I enjoy building useful websites and solving problems through code.</p>
+            <a href="#projects" class="btn">View my work</a>
+
+        </section>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am a Computer Science student interested in web development, programming and new technologies. I enjoy learning and building practical projects. </p>
+        </section>
+
+        <section id="skills">
+            <h1>My Skills</h1>
+            <ul class="skill-lists">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Javascript</li>
+                <li>Java</li>
+                <li>MySQL</li>
+                <li>Git</li>
+
+            </ul>
+        </section>
+        <section id="projects">
+            <h1>My Projects</h1>
+            <div class="project-grid">
+                <article class="project-card">
+                    <span class="project-number">01</span>
+                    <h3>Calculator</h3>
+                    <p>A simple calculator that performs basic arithmetic operations.</p>
+                </article>
+                <article class="project-card">
+                    <span class="project-number">02</span>
+                    <h3>To-Do List</h3>
+                    <p>A website for adding and managing daily tasks.</p>
+                </article>
+                <article class="project-card">
+                    <span class="project-number">03</span>
+                    <h3>Expense Tracker</h3>
+                    <p>An application for organising and tracking personal expenses.</p>
+                </article>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Let's connect</h2>
+            <p>Interested in working together? Get in touch.</p>
+            <div class="contact-link"> 
+                <a href="mailto:alex@exmaple.com" class="btn">Email Me</a>
+                <a href="https://github.com/" class="btn secondary">GitHub</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="year"></span> Sahil Singh. All rights reserved</p>
+    </footer>
+    
+</body>
+</html>
