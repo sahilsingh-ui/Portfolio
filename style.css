@@ -170,6 +170,9 @@ section p{
     margin-top: 20px;
 
 }
+#contact{
+    min-height: 100vh;
+}
 
 .secondary{
     background: var(--surface);
